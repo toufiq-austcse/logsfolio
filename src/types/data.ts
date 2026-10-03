@@ -13,6 +13,7 @@ export interface HomeSections {
   project: boolean;
   education: boolean;
   testimonial: boolean;
+  achievement: boolean;
 }
 
 export interface Home {
@@ -91,6 +92,13 @@ export interface Testimonial {
   linkedin?: string;
 }
 
+export interface Achievement {
+  id: string;
+  title: string;
+  description: string;
+  link?: string;
+}
+
 export interface Certification {
   title: string;
   institution: string;
@@ -104,6 +112,7 @@ export interface Data {
   projects: Project[];
   workExperience: WorkExperience[];
   education: Education[];
+  achievements: Achievement[];
   certifications: Certification[];
   hobbies: string[];
   testimonials: Testimonial[];

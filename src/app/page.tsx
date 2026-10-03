@@ -292,6 +292,39 @@ export default async function Home() {
                 </div>
             </section>
 
+            {/* Achievements Section */}
+            {data.visual.home.sections.achievement && (
+                <section
+                    id="achievements"
+                    className="container max-w-5xl mx-auto py-12 md:py-16 lg:py-20"
+                >
+                    <h2 className="font-bold text-3xl md:text-5xl mb-12">Achievements &amp; Awards</h2>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
+                        {data.achievements.map((a) => (
+                            <Card key={a.id}>
+                                <CardHeader>
+                                    <CardTitle>{a.title}</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <CardDescription>
+                                        {a.description}{" "}
+                                        {a.link && (
+                                            <Link
+                                                href={a.link}
+                                                target="_blank"
+                                                className="text-primary hover:underline"
+                                            >
+                                                View profile
+                                            </Link>
+                                        )}
+                                    </CardDescription>
+                                </CardContent>
+                            </Card>
+                        ))}
+                    </div>
+                </section>
+            )}
+
             {/* Testimonials Section */}
             {data.visual.home.sections.testimonial && (
                 <section

@@ -11,9 +11,9 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Md. Toufiqul Islam - Software Engineer | Node.js, Golang, Docker, Kubernetes",
+  title: "Md. Toufiqul Islam - Lead Software Engineer | Node.js, Golang, Docker, Kubernetes",
   description:
-    "Software engineer with 6 years of professional experience working in high volume and fast paced environments. Skilled in creating scalable and impactful products using variety of technologies including Node.js, Go and Kubernetes & PostgresSQL",
+    "Software engineer with 7+ years of professional experience working in high volume and fast paced environments. Skilled in creating scalable and impactful products using a variety of technologies including Node.js, Go, Docker, Kubernetes & PostgreSQL",
   keywords: [
     "Backend Engineer",
     "Backend Developer",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "Kubernetes",
     "Web Developer",
     "Mobile Developer",
-    "Dhaka Bangladesh",
+    "Ireland",
     "Software Engineer",
   ],
   authors: [{ name: "Md. Toufiqul Islam" }],
@@ -34,18 +34,18 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://toufiq.me",
-    title: "Md. Toufiqul Islam - Software Engineer | Node.js, Golang, Docker, Kubernetes",
+    title: "Md. Toufiqul Islam - Lead Software Engineer | Node.js, Golang, Docker, Kubernetes",
     description:
-      "Software engineer with 6 years of professional experience working in high volume and fast paced environments. Skilled in creating scalable and impactful products using variety of technologies including Node.js, Go and Kubernetes & PostgresSQL",
+      "Software engineer with 7+ years of professional experience working in high volume and fast paced environments. Skilled in creating scalable and impactful products using a variety of technologies including Node.js, Go, Docker, Kubernetes & PostgreSQL",
     images: [{ url: "https://toufiq.me/og-image.jpg" }],
     siteName: "Toufiqul Islam Portfolio",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Md. Toufiqul Islam - Software Engineer",
+    title: "Md. Toufiqul Islam - Lead Software Engineer",
     description:
-      "Software engineer with 6 years of professional experience working in high volume and fast paced environments",
+      "Software engineer with 7+ years of professional experience working in high volume and fast paced environments",
     images: ["https://toufiq.me/og-image.jpg"],
   },
 };
@@ -54,9 +54,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Md. Toufiqul Islam",
-  jobTitle: "Software Engineer",
+  jobTitle: "Lead Software Engineer",
   description:
-    "Software engineer with 6 years of professional experience working in high volume and fast paced environments",
+    "Software engineer with 7+ years of professional experience working in high volume and fast paced environments",
   url: "https://toufiq.me",
   sameAs: [
     "https://www.linkedin.com/in/toufiqcse36/",
@@ -64,8 +64,8 @@ const jsonLd = {
   ],
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Dhaka",
-    addressCountry: "Bangladesh",
+    addressRegion: "Co. Westmeath",
+    addressCountry: "Ireland",
   },
   email: "toufiq.austcse@gmail.com",
   knowsAbout: [

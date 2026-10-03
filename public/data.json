@@ -19,6 +19,10 @@
           "path": "#education"
         },
         {
+          "label": "Achievements",
+          "path": "#achievements"
+        },
+        {
           "label": "Testimonials",
           "path": "#testimonials"
         }
@@ -30,15 +34,16 @@
         "experience": true,
         "project": true,
         "education": true,
-        "testimonial": true
+        "testimonial": true,
+        "achievement": true
       }
     }
   },
   "personalInfo": {
     "name": "Md. Toufiqul Islam",
-    "title": "Software Engineer | Node.js, Golang, Docker, Kubernetes",
-    "location": "Dhaka, Bangladesh",
-    "bio": "A software engineer with 6 years of professional experience working in high volume and fast paced environments. Skilled in creating scalable and impactful products using variety of technologies including Node.js, Go, Docker & kubernetes. Passionate about building robust systems, mentoring engineers, and optimizing performance at scale."
+    "title": "Lead Software Engineer | Node.js, Golang, Docker, Kubernetes",
+    "location": "Co. Westmeath, Ireland",
+    "bio": "A software engineer with 7+ years of professional experience working in high volume and fast paced environments, from individual contributor to engineering lead. Skilled in creating scalable and impactful products using a variety of technologies including Node.js, Go, Docker & Kubernetes. Passionate about building robust systems, mentoring engineers, and optimizing performance at scale. Currently pursuing an MSc in Software Design with Cloud Native Computing in Ireland."
   },
   "contactInfo": {
     "email": "toufiq.austcse@gmail.com",
@@ -51,14 +56,17 @@
   "skills": {
     "languages": [
       "Node.js",
+      "Java",
       "Go (Golang)",
       "JavaScript",
-      "TypeScript"
+      "TypeScript",
+      "Python"
     ],
     "frameworks": [
-      "Gin",
       "Express.js",
-      "Nest.js",
+      "NestJS",
+      "Gin",
+      "Spring Boot",
       "React"
     ],
     "databases": [
@@ -77,10 +85,12 @@
       "SNS",
       "Lambda",
       "CloudFront",
+      "Cloudflare R2",
       "Apache Airflow"
     ],
     "cicd": [
-      "Github Actions"
+      "Github Actions",
+      "Bitbucket Pipelines"
     ],
     "testing": [
       "Jest",
@@ -94,7 +104,6 @@
       "SigNoz"
     ],
     "other": [
-      "REST API",
       "GraphQL",
       "RabbitMQ",
       "TypeORM",
@@ -110,16 +119,19 @@
     {
       "id": "1",
       "title": "Video Touch",
-      "description": "A Video Hosting & Streaming Platform with video transcoding, thumbnail generation, and on-demand streaming via CDN",
+      "description": "A Video Hosting & Streaming Platform with asynchronous video transcoding and thumbnail generation, AI-generated transcriptions (OpenAI & Gemini), and on-demand streaming via CDN, managed through a Next.js dashboard",
       "technologies": [
         "Node.js",
         "NestJS",
         "GraphQL",
+        "OpenAI",
+        "Gemini",
         "MongoDB",
         "RabbitMQ",
         "BullMQ",
         "S3",
         "CloudFront",
+        "Github Actions",
         "Docker",
         "Next.js",
         "shadcn/ui"
@@ -131,14 +143,14 @@
     {
       "id": "2",
       "title": "Deploybl",
-      "description": "Platform as a Service (PaaS) to simplify deployment and management of applications with automatic URL generation and support for any language",
+      "description": "A self-hosted Platform as a Service (PaaS) enabling two-click deployment pipelines for containerized applications, with automated reverse proxy routing and dynamic subdomain provisioning via Traefik",
       "technologies": [
         "Go(Golang)",
         "Gin",
         "MongoDB",
         "RabbitMQ",
         "Traefik",
-        "S3",
+        "AWS S3",
         "Firebase",
         "Docker",
         "Next.js",
@@ -157,7 +169,7 @@
       "companyIntro": "RoBenDevs is a fast-growing company based in Bangladesh developing innovative solutions that meet the needs of today's ever-changing technological landscape.",
       "role": "Lead Software Engineer",
       "startDate": "January 2026",
-      "endDate": "Present",
+      "endDate": "August 2026",
       "technologies": [
         "Node.js",
         "PostgreSQL",
@@ -165,12 +177,12 @@
         "RabbitMQ",
         "WebSocket",
         "Docker",
-        "Kubernetes"
+        "Kubernetes",
+        "Bitbucket"
       ],
       "keyResponsibilities": [
-        "Facilitated system design sessions to architect 4 core CRM modules, ensuring scalable design patterns and seamless integration across components",
-        "Refactored legacy payment handling (Paysafe, Authorize.Net) to account for asynchronous gateway processing, designing an automated reconciliation pipeline to fix transaction status discrepancies",
-        "Designed end-to-end CI/CD pipelines to migrate development servers to on-premises infrastructure, cutting monthly operational costs by ~$600 USD",
+        "Led system design sessions with the engineering team to architect 5 core CRM modules, establishing scalable design patterns and driving them from concept to production deployment",
+        "Designed end-to-end CI/CD pipelines to migrate development servers to on-premises infrastructure, cutting monthly cloud costs by 30%",
         "Managed and mentored 7 engineers through regular 1:1s, code reviews, and career growth plans, boosting overall team delivery speed and code quality"
       ]
     },
@@ -193,10 +205,7 @@
       ],
       "keyResponsibilities": [
         "Owned end-to-end development of core merchant services, including Digital Menu Management, real-time Waitlist Queuing, and automated merchant-facing Notifications, serving 50+ restaurants",
-        "Developed the core public-facing REST API to power the customer reservation platform",
-        "Executed strategic refactoring of legacy codebase to improve code reusability",
-        "Implemented asynchronous job queue using Redis and BullMQ for background tasks",
-        "Partnered with frontend and design teams to define clear API contracts"
+        "Engineered and shipped the core customer-facing reservation platform, powering seamless restaurant discovery and table booking"
       ]
     },
     {
@@ -209,18 +218,15 @@
       "endDate": "August 2025",
       "technologies": [
         "Go(Golang)",
-        "Node.js",
-        "Kubernetes",
         "AWS",
         "OpenTelemetry",
-        "PostgreSQL",
-        "MongoDB",
-        "RabbitMQ"
+        "Docker",
+        "Kubernetes"
       ],
       "keyResponsibilities": [
-        "Led the backend web engineering team",
-        "Reduced cloud infrastructure costs by 60% through strategic optimization initiatives",
-        "Led end-to-end implementation of OpenTelemetry across microservices that enhanced system monitoring capabilities"
+        "Promoted to Engineering Manager to manage a 4-person backend engineering team, taking full ownership of team velocity and feature releases",
+        "Slashed cloud infrastructure costs by 60% through strategic optimization initiatives",
+        "Spearheaded end-to-end OpenTelemetry integration across microservices, enabling distributed tracing and improving system observability"
       ]
     },
     {
@@ -232,24 +238,22 @@
       "endDate": "May 2025",
       "technologies": [
         "Node.js",
-        "NestJS",
         "Go(Golang)",
-        "AWS",
-        "Firebase",
-        "Docker",
-        "RabbitMQ",
+        "Redis",
+        "BullMQ",
         "PostgreSQL",
-        "MongoDB"
+        "MongoDB",
+        "FFmpeg",
+        "AWS MediaLive",
+        "AWS MediaPackage",
+        "CloudFront"
       ],
       "keyResponsibilities": [
         "Rearchitected the caching strategy for the critical Central Routine API, slashing peak-hour p99 latency by over 85% to ensure a reliable user experience under high load",
-        "Led Live Video Streaming infrastructure for conducting live classes with real-time interactions. Serves around 30k students participating in different live classes and handling approximately 100k RPM during peak hours every day",
-        "Architected and deployed an in-house Video Processing Pipeline, reducing monthly operational costs by 75% while processing over 800 videos",
-        "Reduced cloud infrastructure costs by 60% through strategic optimization initiatives",
-        "Led end-to-end implementation of OpenTelemetry across microservices that enhanced system monitoring capabilities",
+        "Led the Live Video Streaming infrastructure powering 600+ monthly interactive classes, scaling the platform to serve 30k+ concurrent students at peak loads of 100k RPM daily",
+        "Architected and deployed an in-house Video Processing Pipeline, reducing monthly operational costs by 75% while processing over 1000 videos",
         "Collaborated with cross functional teams to design, develop, and deploy features to production",
-        "Mentored junior engineers & interns to build production ready services",
-        "Implemented asynchronous job queue using Redis and BullMQ for background tasks"
+        "Mentored junior engineers & interns to build production-ready services"
       ]
     },
     {
@@ -262,16 +266,18 @@
       "technologies": [
         "Node.js",
         "NestJS",
-        "AWS",
-        "Firebase",
-        "Docker",
+        "Express.js",
         "PostgreSQL",
-        "MongoDB"
+        "MongoDB",
+        "RabbitMQ",
+        "AWS S3",
+        "SQS",
+        "SNS",
+        "Lambda"
       ],
       "keyResponsibilities": [
-        "Developed REST API for different microservices of 10MS Billing System, handling 10k+ transactions every day",
-        "Designed and led the development of an automated push notification system using event-driven Microservice Architecture",
-        "Implemented REST API for Exam Service, resulting in onboarding 140k new users",
+        "Engineered core REST microservices for the 10MS Billing System, reliably processing 10k+ daily transactions",
+        "Developed REST API for Exam Service, resulting in onboarding 140k new users",
         "Integrated AWS tools like S3, SNS, SQS and Lambda with the application"
       ]
     },
@@ -285,14 +291,14 @@
       "endDate": "July 2019",
       "technologies": [
         "Node.js",
+        "NestJS",
         "RabbitMQ",
         "MongoDB",
         "React"
       ],
       "keyResponsibilities": [
-        "Designed and built full-stack applications (Angular, Node.js) to visualize real-time activity and health metrics from IoT livestock tracking hardware",
-        "Implemented message queuing with RabbitMQ and MongoDB to reliably process and store high-volume sensor telemetry data",
-        "Engineered the MVP software presented to investors, playing a direct role in securing initial VC funding from R-Ventures"
+        "Engineered full-stack applications (React, Node.js) and real-time visualization dashboards for IoT livestock tracking hardware, building the core MVP that directly secured initial VC funding from R-Ventures",
+        "Architected high-throughput telemetry ingestion pipelines using RabbitMQ and MongoDB to reliably process and store high-volume sensor health data"
       ]
     }
   ],
@@ -300,9 +306,10 @@
     {
       "id": "tus",
       "institution": "Technological University of the Shannon",
-        "degree": "Master of Science in Software Design With Cloud Native Computing",
-        "startDate": "September 2026",
-        "endDate": "September 2027"
+      "degree": "Master of Science in Software Design with Cloud Native Computing",
+      "startDate": "September 2026",
+      "endDate": "August 2027 (Expected)",
+      "description": "Core Coursework: Container Design and Deployment, Continuous Build and Delivery, Applied Scripting, Microservices Architecture, Object-Oriented Programming"
     },
     {
       "id": "aust",
@@ -310,7 +317,19 @@
       "degree": "Bachelor of Science in Computer Science and Engineering",
       "description": "Undergraduate Thesis: Greenness Analysis of Dhaka City Using the NDVI MODIS Satellite Database",
       "startDate": "November 2015",
-      "endDate": "February 2020"
+      "endDate": "January 2020"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "best-performer",
+      "title": "Best Performer",
+      "description": "Selected as \"Best Performer\" at 10 Minute School Ltd (H1 2022) for exceptional engineering contribution."
+    },
+    {
+      "id": "aust-contest",
+      "title": "4th Position",
+      "description": "Ranked 4th among 84 teams in the Intra AUST Programming Contest, Spring 2017 semester."
     }
   ],
   "testimonials": [
