@@ -53,13 +53,19 @@ export interface Skills {
   other: string[];
 }
 
+export interface ProjectFlowStep {
+  title: string;
+  detail: string;
+}
+
 export interface Project {
   title: string;
   description: string;
+  highlights: string[];
+  flow_steps: ProjectFlowStep[];
   technologies: string[];
   live_url: string;
   code_repo_url: string;
-  cover: string;
 }
 
 export interface WorkExperience {

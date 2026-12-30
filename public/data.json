@@ -128,7 +128,18 @@
     {
       "id": "1",
       "title": "Video Touch",
-      "description": "A Video Hosting & Streaming Platform with asynchronous video transcoding and thumbnail generation, AI-generated transcriptions (OpenAI & Gemini), and on-demand streaming via CDN, managed through a Next.js dashboard",
+      "description": "Video hosting and streaming platform",
+      "highlights": [
+        "Transcodes videos and generates thumbnails through an asynchronous job queue",
+        "Creates transcriptions automatically with the OpenAI and Gemini APIs",
+        "Streams video on demand through a CDN, managed from a Next.js dashboard"
+      ],
+      "flow_steps": [
+        {"title": "Upload", "detail": "Next.js dashboard"},
+        {"title": "Queue", "detail": "RabbitMQ, BullMQ"},
+        {"title": "Process", "detail": "Transcoding, thumbnails, AI transcription"},
+        {"title": "Stream", "detail": "S3, CloudFront CDN"}
+      ],
       "technologies": [
         "Node.js",
         "NestJS",
@@ -145,14 +156,24 @@
         "Next.js",
         "shadcn/ui"
       ],
-      "live_url": "https://github.com/toufiq-austcse/video-touch",
-      "code_repo_url": "https://github.com/toufiq-austcse/video-touch",
-      "cover": "/assets/vdiotouch.png"
+      "live_url": "",
+      "code_repo_url": "https://github.com/toufiq-austcse/video-touch"
     },
     {
       "id": "2",
       "title": "Deploybl",
-      "description": "A self-hosted Platform as a Service (PaaS) enabling two-click deployment pipelines for containerized applications, with automated reverse proxy routing and dynamic subdomain provisioning via Traefik",
+      "description": "Self-hosted Platform as a Service (PaaS)",
+      "highlights": [
+        "Deploys containerized applications in two clicks",
+        "Routes traffic to each application through an automated reverse proxy",
+        "Provisions a subdomain dynamically for every deployment"
+      ],
+      "flow_steps": [
+        {"title": "Deploy", "detail": "Two clicks from the dashboard"},
+        {"title": "Run", "detail": "Docker container"},
+        {"title": "Route", "detail": "Traefik reverse proxy"},
+        {"title": "Go live", "detail": "Dynamic subdomain"}
+      ],
       "technologies": [
         "Go(Golang)",
         "Gin",
@@ -165,9 +186,8 @@
         "Next.js",
         "shadcn/ui"
       ],
-      "live_url": "https://github.com/toufiq-austcse/deploybl",
-      "code_repo_url": "https://github.com/toufiq-austcse/deploybl",
-      "cover": "/assets/deploybl.png"
+      "live_url": "",
+      "code_repo_url": "https://github.com/toufiq-austcse/deploybl"
     }
   ],
   "workExperience": [
