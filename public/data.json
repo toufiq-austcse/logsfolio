@@ -19,6 +19,10 @@
           "path": "#education"
         },
         {
+          "label": "Certifications",
+          "path": "#certifications"
+        },
+        {
           "label": "Achievements",
           "path": "#achievements"
         },
@@ -35,7 +39,8 @@
         "project": true,
         "education": true,
         "testimonial": true,
-        "achievement": true
+        "achievement": true,
+        "certification": true
       }
     }
   },
@@ -67,7 +72,8 @@
       "NestJS",
       "Gin",
       "Spring Boot",
-      "React"
+      "React",
+      "Angular"
     ],
     "databases": [
       "MySQL",
@@ -80,11 +86,14 @@
     "infrastructure": [
       "Docker",
       "Kubernetes",
-      "AWS S3",
+      "S3",
       "SQS",
       "SNS",
       "Lambda",
       "CloudFront",
+      "MediaLive",
+      "MediaPackage",
+      "Azure",
       "Cloudflare R2",
       "Apache Airflow"
     ],
@@ -111,8 +120,8 @@
       "Git",
       "Linux",
       "Firebase",
-      "Github Copilot",
-      "Claude Code"
+      "Copilot",
+      "Claude"
     ]
   },
   "projects": [
@@ -343,6 +352,15 @@
       "feedback": "As the CTO at JIAK, I had the opportunity to work closely with Md Toufiqul Islam, and he consistently proved to be one of the most grounded, dependable, and high-impact backend engineers on the team. During our crucial 0→1 phase, Toufiq made several foundational contributions that strengthened the core architecture of JIAK’s merchant and customer systems.\n\nHe has a remarkable ability to transform complexity into clarity. Whether refactoring legacy modules, establishing cleaner design patterns, or bringing structure to areas that needed a more scalable approach, his work always elevated the codebase and set new standards for maintainability. His problem-solving approach mirrors what I expect from top startup engineers: thoughtful root-cause analysis, disciplined execution, and the instinct to always leave systems in a better state than he found them.\n\nBeyond backend engineering, Toufiq contributed across the stack—supporting infrastructure work, collaborating closely with DevOps, and helping maintain our monitoring and observability systems. His involvement ensured our services remained stable, predictable, and production-ready as we continued to scale.\n\nToufiq embodies a true startup-engineer mindset — proactive, resourceful, deeply curious, and unfazed by ambiguity. He collaborates exceptionally well across teams and brings a level of maturity and calmness that’s rare. His contributions to post-mortems, technical discussions, and architecture improvements were consistently well-structured, insightful, and action-oriented.\n\nHe is an engineer who takes ownership, thinks long-term, and operates with a builder’s mentality. Any team looking to add a thoughtful, reliable, and scalable-system-oriented backend engineer would be very fortunate to have him.\n\nI strongly recommend Md Toufiqul Islam for any challenging backend or platform engineering role — he will raise the technical bar wherever he goes."
     }
   ],
-  "certifications": [],
+  "certifications": [
+    {
+      "id": "aws-cloud-practitioner",
+      "title": "AWS Certified Cloud Practitioner",
+      "institution": "Amazon Web Services",
+      "date": "December 2026",
+      "badge": "/assets/aws-cloud-practitioner.png",
+      "link": "https://www.credly.com/badges/1ba4f27f-1015-4ccd-b2f7-a21f9e00cf44/public_url"
+    }
+  ],
   "hobbies": []
 }

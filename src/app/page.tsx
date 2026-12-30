@@ -292,6 +292,47 @@ export default async function Home() {
                 </div>
             </section>
 
+            {/* Certifications Section */}
+            {data.visual.home.sections.certification && (
+                <section
+                    id="certifications"
+                    className="container max-w-5xl mx-auto py-12 md:py-16 lg:py-20"
+                >
+                    <h2 className="font-bold text-3xl md:text-5xl mb-12">Certifications</h2>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
+                        {data.certifications.map((c) => (
+                            <Card key={c.id} className="flex items-center gap-4 p-6">
+                                {c.badge && (
+                                    <Image
+                                        src={`${basePath}${c.badge}`}
+                                        alt={`${c.title} badge`}
+                                        width={80}
+                                        height={80}
+                                        className="h-20 w-20 shrink-0 object-contain"
+                                    />
+                                )}
+                                <div>
+                                    <CardTitle className="text-xl leading-tight">{c.title}</CardTitle>
+                                    <CardDescription className="mt-1.5">
+                                        {c.institution} · Issued {c.date}
+                                    </CardDescription>
+                                    {c.link && (
+                                        <Link
+                                            href={c.link}
+                                            target="_blank"
+                                            aria-label={`Verify ${c.title} credential`}
+                                            className="mt-3 inline-block text-sm text-primary hover:underline"
+                                        >
+                                            Verify credential
+                                        </Link>
+                                    )}
+                                </div>
+                            </Card>
+                        ))}
+                    </div>
+                </section>
+            )}
+
             {/* Achievements Section */}
             {data.visual.home.sections.achievement && (
                 <section
