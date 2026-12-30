@@ -5,7 +5,6 @@ import {
     Card,
     CardContent,
     CardDescription,
-    CardFooter,
     CardHeader,
     CardTitle,
 } from "@/components/ui/card";
@@ -209,57 +208,68 @@ export default async function Home() {
                 className="container max-w-5xl mx-auto py-12 md:py-16 lg:py-20"
             >
                 <h2 className="font-bold text-3xl md:text-5xl mb-12">My Projects</h2>
-                <div className="grid grid-cols-1 gap-4 lg:gap-6">
+                <div className="grid grid-cols-1 gap-6">
                     {data.projects.map((project) => (
-                        <Card key={project.title} className="flex flex-col lg:flex-row">
-                            <div className="w-full lg:w-1/3 p-2 flex items-center">
-                                <Image
-                                    src={`${basePath}${project.cover}`}
-                                    alt="Project 1"
-                                    height={200}
-                                    width={300}
-                                    className="rounded-md object-cover"
-                                />
-                            </div>
+                        <Card key={project.title} className="grid overflow-hidden md:grid-cols-5">
+                            <div className="flex flex-col p-6 md:col-span-3 md:p-8">
+                                <CardTitle>{project.title}</CardTitle>
+                                <p className="mt-2 text-muted-foreground">{project.description}</p>
 
-                            <div className="w-full lg:w-2/3">
-                                <CardHeader>
-                                    <CardTitle>{project.title}</CardTitle>
-                                    <div className="flex flex-wrap gap-2">
-                                        {project.technologies.map((tech) => (
-                                            <Badge key={tech} variant="secondary">
-                                                {tech}
-                                            </Badge>
-                                        ))}
-                                    </div>
-                                </CardHeader>
-                                <CardContent>
-                                    <CardDescription>{project.description}</CardDescription>
-                                </CardContent>
-                                <CardFooter>
-                                    <div className="flex space-x-3">
-                                        <Link
-                                            target="_blank"
-                                            href={project.live_url}
-                                            prefetch={false}
-                                        >
-                                            <Button size="sm">
-                                                <GlobeIcon className="h-3 w-3 mr-2"/>
+                                <ul className="mt-5 list-disc space-y-2 pl-4 text-sm marker:text-primary">
+                                    {project.highlights.map((highlight) => (
+                                        <li key={highlight}>{highlight}</li>
+                                    ))}
+                                </ul>
+
+                                <div className="mt-6 flex flex-wrap gap-1.5">
+                                    {project.technologies.map((tech) => (
+                                        <Badge key={tech} variant="secondary" className="text-xs">
+                                            {tech}
+                                        </Badge>
+                                    ))}
+                                </div>
+
+                                <div className="mt-auto flex flex-wrap gap-3 pt-6">
+                                    {project.live_url && (
+                                        <Button size="sm" asChild>
+                                            <Link target="_blank" href={project.live_url} prefetch={false}>
+                                                <GlobeIcon className="h-4 w-4 mr-2"/>
                                                 Live Demo
-                                            </Button>
-                                        </Link>
+                                            </Link>
+                                        </Button>
+                                    )}
+                                    <Button size="sm" variant="outline" asChild>
                                         <Link
                                             target="_blank"
                                             href={project.code_repo_url}
                                             prefetch={false}
+                                            aria-label={`View ${project.title} on GitHub`}
                                         >
-                                            <Button size="sm" variant="outline">
-                                                <GitHubLogoIcon className="h-3 w-3 mr-2"/>
-                                                Open Repository
-                                            </Button>
+                                            <GitHubLogoIcon className="h-4 w-4 mr-2"/>
+                                            View on GitHub
                                         </Link>
-                                    </div>
-                                </CardFooter>
+                                    </Button>
+                                </div>
+                            </div>
+
+                            <div className="border-t bg-muted/50 p-6 md:col-span-2 md:border-l md:border-t-0 md:p-8">
+                                <h4 className="text-sm font-semibold">How it works</h4>
+                                <ol className="mt-5">
+                                    {project.flow_steps.map((step) => (
+                                        <li key={step.title} className="group relative pb-6 pl-7 last:pb-0">
+                                            <span
+                                                aria-hidden="true"
+                                                className="absolute bottom-0 left-[5px] top-3 w-px bg-primary/30 group-last:hidden"
+                                            />
+                                            <span
+                                                aria-hidden="true"
+                                                className="absolute left-0 top-1.5 h-[11px] w-[11px] rounded-full border-2 border-primary bg-background"
+                                            />
+                                            <div className="font-medium leading-6">{step.title}</div>
+                                            <div className="text-sm text-muted-foreground">{step.detail}</div>
+                                        </li>
+                                    ))}
+                                </ol>
                             </div>
                         </Card>
                     ))}
@@ -291,6 +301,47 @@ export default async function Home() {
                     ))}
                 </div>
             </section>
+
+            {/* Certifications Section */}
+            {data.visual.home.sections.certification && (
+                <section
+                    id="certifications"
+                    className="container max-w-5xl mx-auto py-12 md:py-16 lg:py-20"
+                >
+                    <h2 className="font-bold text-3xl md:text-5xl mb-12">Certifications</h2>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
+                        {data.certifications.map((c) => (
+                            <Card key={c.id} className="flex items-center gap-4 p-6">
+                                {c.badge && (
+                                    <Image
+                                        src={`${basePath}${c.badge}`}
+                                        alt={`${c.title} badge`}
+                                        width={80}
+                                        height={80}
+                                        className="h-20 w-20 shrink-0 object-contain"
+                                    />
+                                )}
+                                <div>
+                                    <CardTitle className="text-xl leading-tight">{c.title}</CardTitle>
+                                    <CardDescription className="mt-1.5">
+                                        {c.institution} · Issued {c.date}
+                                    </CardDescription>
+                                    {c.link && (
+                                        <Link
+                                            href={c.link}
+                                            target="_blank"
+                                            aria-label={`Verify ${c.title} credential`}
+                                            className="mt-3 inline-block text-sm text-primary hover:underline"
+                                        >
+                                            Verify credential
+                                        </Link>
+                                    )}
+                                </div>
+                            </Card>
+                        ))}
+                    </div>
+                </section>
+            )}
 
             {/* Achievements Section */}
             {data.visual.home.sections.achievement && (

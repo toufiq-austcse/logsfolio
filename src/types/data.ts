@@ -14,6 +14,7 @@ export interface HomeSections {
   education: boolean;
   testimonial: boolean;
   achievement: boolean;
+  certification: boolean;
 }
 
 export interface Home {
@@ -52,13 +53,19 @@ export interface Skills {
   other: string[];
 }
 
+export interface ProjectFlowStep {
+  title: string;
+  detail: string;
+}
+
 export interface Project {
   title: string;
   description: string;
+  highlights: string[];
+  flow_steps: ProjectFlowStep[];
   technologies: string[];
   live_url: string;
   code_repo_url: string;
-  cover: string;
 }
 
 export interface WorkExperience {
@@ -100,9 +107,12 @@ export interface Achievement {
 }
 
 export interface Certification {
+  id: string;
   title: string;
   institution: string;
   date: string;
+  badge?: string;
+  link?: string;
 }
 
 export interface Data {
